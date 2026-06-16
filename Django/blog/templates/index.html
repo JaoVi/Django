@@ -1,0 +1,8 @@
+<h1> Meu Blog Django</h1>
+<ul>
+    {% for post in posts %}
+        <li>
+            <a href="{% url 'post_detalhe' post.id%}">{{ post.titulo }}</a>
+        </li>
+    {% endfor %}
+</ul>
